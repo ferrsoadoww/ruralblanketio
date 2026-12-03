@@ -30,20 +30,39 @@ void is_prime() {
     (void)prime;
 }
 
+void center_digit() {
+    int n = 98765;
+    int digits = 0;
+    int temp = n;
+    while (temp > 0) { digits += 1; temp /= 10; }
+    for (int i = 1; i < digits / 2; ++i) n /= 10;
+    int center = n % 10;
+    (void)center;
+}
+
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int brisk_quartz();
-extern "C" void still_canyon();
-extern "C" void amber_thicket();
-extern "C" void hidden_hollow();
-extern "C" void swift_kite();
+extern "C" void golden_lantern();
+extern "C" void ivory_marble();
+extern "C" void hidden_quartz();
 
 int main() {
     sum_squares();
     integer_sqrt();
     average_values();
     is_prime();
-    still_canyon();
-    amber_thicket();
-    hidden_hollow();
-    swift_kite();
+    center_digit();
+    char_frequency();
+    golden_lantern();
+    ivory_marble();
+    hidden_quartz();
     return brisk_quartz();
 }
